@@ -139,3 +139,12 @@
 *  ADD: Alarm quittieren über das Display
 *  ADD: Nextion Display über Terminal flashen möglich
 *  ADD: Nextion V0.7 überarbeitet auf Alarm quittieren + neue Sondereichen bei der Password eingabe mit Shift
+
+# Changelog 2.3.1-0
+* FIX: Shutdown des Displays beim herunterfahren über WebGUI
+* FIX: Hinzufügen mehrerer WLANs über das Display
+* FIX: Nextion v0.9 RAM-Bedarf verbessert
+* FIX: Nextion v0.9 Tastaturen angepasst
+* FIX: Nextion v0.9 Shutdown gefixt
+* ADD: Refresh der WebGUI-Werte beim ändern über das Display
+* CHANGE: Nextion v0.9 Neue Symbole für Temp min/max
