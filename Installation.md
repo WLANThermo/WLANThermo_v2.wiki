@@ -45,9 +45,11 @@ Create update flag:
 
 # Building
 
+Requires a Debian or Ubuntu system with some dependencies installed (build-essentials, docker)
+
 ## Building a custom installer
 
-1. Clone the Repository local: `git clone https://github.com/WLANThermo/WLANThermo_v2`
+1. Clone the official Repository to your local machine: `git clone https://github.com/WLANThermo/WLANThermo_v2`
 1. Run create_installer.sh in the build directory `./WLANThermo_v2/build/create_installer.sh`
 1. finished installer is in `build/run`
 
