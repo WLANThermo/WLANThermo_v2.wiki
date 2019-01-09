@@ -52,11 +52,3 @@ Requires a Debian or Ubuntu system with some dependencies installed (build-essen
 1. Clone the official Repository to your local machine: `git clone https://github.com/WLANThermo/WLANThermo_v2`
 1. Run create_installer.sh in the build directory `./WLANThermo_v2/build/create_installer.sh`
 1. finished installer is in `build/run`
-
-## Building a custom image
-
-1. Clone the Repository local: `git clone https://github.com/WLANThermo/pi-gen`
-1. Create a "config" file with "IMG_NAME='WLANThermo'" inside
-1. Copy the installer build above into stage3/02-install-package/files/ `cp WLANThermo_v2/build/run/WLANThermo_install-2.7.0.run  pi-gen/stage3/02-install-package/files/WLANThermo_install.run`
-1. Run build.sh `./build.sh`
-1. finished image is in `work/XXXX-XX-XX-WLANThermo/export-image/XXXX-XX-XX-WLANThermo-wlanthermo.img`
